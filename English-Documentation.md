@@ -1,1 +1,1 @@
-update description：
+update description（We are still in the translation, please wait a few days）：
