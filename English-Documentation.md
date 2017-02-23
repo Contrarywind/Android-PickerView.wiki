@@ -17,7 +17,7 @@ OR
 <type>pom</type>
 </dependency>
 ```
-## Sample use：
+## Sample usage：
 
 ```java
 //TimePicker
