@@ -5,7 +5,7 @@
 
 ### Dependencies：
 ```java
-compile 'com.contrarywind:Android-PickerView:3.0.2'
+compile 'com.contrarywind:Android-PickerView:3.0.3'
 ```
 OR
 ### Maven：
@@ -13,7 +13,7 @@ OR
 <dependency> 
 <groupId>com.contrarywind</groupId> 
 <artifactId>Android-PickerView</artifactId>
-<version>3.0.2</version>
+<version>3.0.3</version>
 <type>pom</type>
 </dependency>
 ```
@@ -54,7 +54,7 @@ OR
                 tvTime.setText(getTime(date));
             }
         })
-                /*.setType(TimePickerView.Type.ALL)//default all
+                .setType(TimePickerView.Type.ALL)//default all
                 .setCancelText("Cancel")
                 .setSubmitText("Sure")
                 .setContentSize(18)
@@ -65,9 +65,10 @@ OR
                 .setTitleColor(Color.BLACK)
                 .setSubmitColor(Color.BLUE)
                 .setCancelColor(Color.BLUE)
-                .setBackgroundColor(0xFF000000)// Night mode
-                .setRange(calendar.get(Calendar.YEAR) - 20, calendar.get(Calendar.YEAR) + 20)//default 1900-2100 years *//*
-                .setDate(new Date())// default system*/
+                .setTitleBgColor(0xFF333333)//Night mode
+                .setBgColor(0xFF000000)//Night mode
+                .setRange(calendar.get(Calendar.YEAR) - 20, calendar.get(Calendar.YEAR) + 20)//default 1900-2100 years 
+                .setDate(new Date())// default system
                 .setLabel("year","month","day","hours","mins","seconds")
                 .build();
 ```
@@ -91,7 +92,8 @@ pvOptions = new  OptionsPickerView.Builder(this, new OptionsPickerView.OnOptions
                 .setTitleColor(Color.BLACK)
                 .setSubmitColor(Color.BLUE)
                 .setCancelColor(Color.BLUE)
-                .setBackgroundColor(Color.WHITE)
+                .setTitleBgColor(0xFF333333)//Night mode
+                .setBgColor(0xFF000000)//Night mode
                 .setContentTextSize(18)
                 .setLinkage(false)
                 .setLabels("province", "city", "district")
